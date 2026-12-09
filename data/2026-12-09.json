@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "us_indices": {
+    "dow": {
+      "close": 50738.8,
+      "change_pct": 0.63
+    },
+    "nasdaq": {
+      "close": 24026.11,
+      "change_pct": 0.84
+    },
+    "sp500": {
+      "close": 7257.08,
+      "change_pct": 0.48
+    },
+    "sox": {
+      "close": 8933.82,
+      "change_pct": -0.65
+    }
+  },
+  "twse_index": {
+    "close": 38633.29,
+    "change_pct": -0.88,
+    "ma5": 39900.59,
+    "ma10": null,
+    "above_ma5": false,
+    "above_ma10": null,
+    "trading_value_billion": 5561.5,
+    "trading_date": "2026-12-09"
+  },
+  "tpex_index": null,
+  "institutional": {
+    "自營商(自行買賣)": -901472137,
+    "自營商(避險)": -854079178,
+    "投信": 1992336337,
+    "外資及陸資(不含外資自營商)": -35730599876,
+    "外資自營商": 0,
+    "合計": -35493814854
+  },
+  "foreign_futures": {
+    "date": "20261208",
+    "net_open_interest": -97085,
+    "change_from_prev": 6501
+  },
+  "macro": {
+    "dxy": 104.82,
+    "usdtwd": 33.02,
+    "us10y": 5.0
+  },
+  "stocks": {
+    "tsmc_2330": {
+      "close": 2120.0,
+      "change_pct": -0.47
+    },
+    "nvda": {
+      "close": 129.86,
+      "change_pct": -0.77
+    },
+    "tsla": {
+      "close": 364.7,
+      "change_pct": -0.93
+    },
+    "aapl": {
+      "close": 354.05,
+      "change_pct": 1.31
+    },
+    "tsm_adr": {
+      "close": 337.64,
+      "change_pct": -0.93
+    }
+  },
+  "ok": false,
+  "missing_fields": [
+    "tpex_index"
+  ]
+}
