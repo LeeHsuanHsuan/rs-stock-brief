@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "us_indices": {
+    "dow": {
+      "close": 48993.88,
+      "change_pct": -0.31
+    },
+    "nasdaq": {
+      "close": 23587.96,
+      "change_pct": 1.09
+    },
+    "sp500": {
+      "close": 7066.17,
+      "change_pct": 0.28
+    },
+    "sox": {
+      "close": 9167.84,
+      "change_pct": 4.24
+    }
+  },
+  "twse_index": {
+    "close": 37028.17,
+    "change_pct": 0.58,
+    "ma5": 38066.56,
+    "ma10": 39501.77,
+    "above_ma5": false,
+    "above_ma10": false,
+    "trading_value_billion": 6390.8,
+    "trading_date": "2026-12-14"
+  },
+  "tpex_index": {
+    "close": 286.98,
+    "change_pct": -1.28,
+    "ma5": 298.89,
+    "ma10": 306.58,
+    "above_ma5": false,
+    "above_ma10": false,
+    "trading_value_billion": null
+  },
+  "institutional": {
+    "自營商(自行買賣)": -355608241,
+    "自營商(避險)": 510455598,
+    "投信": -3065617436,
+    "外資及陸資(不含外資自營商)": 24907277963,
+    "外資自營商": 0,
+    "合計": 21996507884
+  },
+  "foreign_futures": {
+    "date": "20261211",
+    "net_open_interest": -96653,
+    "change_from_prev": 0
+  },
+  "macro": {
+    "dxy": 105.75,
+    "usdtwd": 33.07,
+    "us10y": 4.88
+  },
+  "stocks": {
+    "tsmc_2330": {
+      "close": 2050.0,
+      "change_pct": 1.99
+    },
+    "nvda": {
+      "close": 127.53,
+      "change_pct": 1.56
+    },
+    "tsla": {
+      "close": 349.17,
+      "change_pct": 0.37
+    },
+    "aapl": {
+      "close": 338.65,
+      "change_pct": -0.81
+    },
+    "tsm_adr": {
+      "close": 330.97,
+      "change_pct": 2.07
+    }
+  },
+  "ok": false,
+  "missing_fields": [
+    "gemini生成失敗: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+  ]
+}
